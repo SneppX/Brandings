@@ -29,14 +29,14 @@ Every entry in metadata/assets.json should include:
 
 ## Current inventory
 
-| Category | Current approved assets |
-| --- | ---: |
-| Logos and wordmarks | 0 |
-| Icons and favicons | 0 |
-| Color definitions | 0 |
-| Typography | 0 |
-| Backgrounds and patterns | 0 |
-| Social and community graphics | 0 |
-| Templates | 0 |
+| Category | Approved | Draft references |
+| --- | ---: | ---: |
+| Logos and wordmarks | 0 | 1 |
+| Icons and favicons | 0 | 2 |
+| Color definitions | 0 | 0 |
+| Typography | 0 | 0 |
+| Backgrounds and patterns | 0 | 0 |
+| Social and community graphics | 0 | 2 |
+| Templates | 0 | 0 |
 
-Counts remain zero until approved assets are catalogued.
+Five existing product/site assets have been copied into this repository as draft references. None is approved as the canonical SneppX organization identity.

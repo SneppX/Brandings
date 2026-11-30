@@ -1,4 +1,52 @@
 {
   "schema_version": 1,
-  "assets": []
+  "assets": [
+    {
+      "id": "sneppxov-site-favicon",
+      "path": "assets/products/sneppxov/favicon.svg",
+      "category": "product-site-icon",
+      "description": "Existing 40x40 SneppXOV site favicon: purple rounded square with a white S glyph. Reference copy only; not yet approved as the canonical SneppX organization mark.",
+      "status": "draft",
+      "source": "https://github.com/SneppX/sneppxov/blob/main/favicon.svg",
+      "license": "SneppX internal asset; see LICENSE; approval pending."
+    },
+    {
+      "id": "sneppx-alg-docs-logo",
+      "path": "assets/products/sneppx-alg/docs-logo.jpeg",
+      "category": "product-documentation-mark",
+      "description": "Existing raster mark used by the SneppX-ALG MkDocs theme as logo and favicon: white segmented circular emblem on a black background. No vector master was located during this audit.",
+      "status": "draft",
+      "source": "https://github.com/SneppX/sneppx-alg/blob/main/docs/logo.jpeg",
+      "license": "SneppX internal asset; see LICENSE; approval pending."
+    },
+    {
+      "id": "sneppx-alg-social-preview",
+      "path": "assets/products/sneppx-alg/social-preview.png",
+      "category": "product-social-preview",
+      "description": "Existing GitHub social-preview image for SneppX-ALG. Product-specific promotional artwork.",
+      "status": "draft",
+      "source": "https://github.com/SneppX/sneppx-alg/blob/main/.github/social-preview.png",
+      "license": "SneppX internal asset; see LICENSE; approval pending."
+    },
+    {
+      "id": "sneppx-alg-promo-graphic",
+      "path": "assets/products/sneppx-alg/promo-branding.svg",
+      "category": "product-promotional-graphic",
+      "description": "Existing 1600 by 900 SneppX-ALG promotional graphic with a violet layered framework illustration and Alpha status label. Product-specific artwork, not the organization logo.",
+      "status": "draft",
+      "source": "https://github.com/SneppX/sneppxov/blob/main/assets/sneppx-alg-branding.svg",
+      "license": "SneppX internal asset; see LICENSE; approval pending.",
+      "dimensions": "1600x900"
+    },
+    {
+      "id": "vstodo-site-favicon",
+      "path": "assets/products/vstodo/favicon.svg",
+      "category": "product-site-icon",
+      "description": "Existing VSTodo 64x64 favicon: mint rounded tile with a dark V monogram. Product-specific mark.",
+      "status": "draft",
+      "source": "https://github.com/SneppX/vstodo/blob/main/docs/favicon.svg",
+      "license": "SneppX internal asset; see LICENSE; approval pending.",
+      "dimensions": "64x64"
+    }
+  ]
 }
