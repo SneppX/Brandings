@@ -36,7 +36,11 @@ Brandings/
 │   ├── typography/
 │   ├── backgrounds/
 │   ├── social/
-│   └── templates/
+│   ├── templates/
+│   └── products/
+│       ├── sneppx-alg/
+│       ├── sneppxov/
+│       └── vstodo/
 ├── docs/
 │   ├── usage/
 │   └── decisions/
