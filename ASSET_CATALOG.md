@@ -1,0 +1,42 @@
+# SneppX Brand Asset Catalog
+
+This catalog is the source of truth for brand asset status and usage.
+
+No official artwork is registered yet. Do not infer that an asset is approved merely because it exists in the repository.
+
+## Status definitions
+
+| Status | Meaning |
+| --- | --- |
+| approved | Reviewed and authorized for official use |
+| draft | Work in progress; not for public use |
+| deprecated | Superseded; retained for historical reference |
+| restricted | Authorized only for the documented purpose |
+
+## Catalog requirements
+
+Every entry in metadata/assets.json should include:
+
+- Stable asset identifier
+- Repository-relative path
+- Asset category
+- Human-readable description
+- Approval status
+- Variant and background compatibility, where relevant
+- Dimensions or export details, where relevant
+- Source and license/attribution information
+- Reviewer and approval date for approved assets
+
+## Current inventory
+
+| Category | Current approved assets |
+| --- | ---: |
+| Logos and wordmarks | 0 |
+| Icons and favicons | 0 |
+| Color definitions | 0 |
+| Typography | 0 |
+| Backgrounds and patterns | 0 |
+| Social and community graphics | 0 |
+| Templates | 0 |
+
+Counts remain zero until approved assets are catalogued.
