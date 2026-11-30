@@ -27,34 +27,73 @@ jobs:
         run: |
           import json
           import pathlib
+          import re
           import sys
           import xml.etree.ElementTree as ET
 
           root = pathlib.Path(".")
           errors = []
           metadata = root / "metadata" / "assets.json"
+          schema = root / "metadata" / "assets.schema.json"
+          allowed_statuses = {"approved", "draft", "deprecated", "restricted"}
+          required_fields = {"id", "path", "category", "description", "status", "source", "license"}
 
-          if metadata.exists():
+          if not metadata.is_file():
+              errors.append("metadata/assets.json is required")
+          else:
               try:
                   data = json.loads(metadata.read_text(encoding="utf-8"))
                   if not isinstance(data, dict) or data.get("schema_version") != 1:
                       errors.append("metadata/assets.json must be an object with schema_version=1")
-                  if not isinstance(data.get("assets", []), list):
+                  assets = data.get("assets", []) if isinstance(data, dict) else []
+                  if not isinstance(assets, list):
                       errors.append("metadata/assets.json assets must be a list")
-                  for item in data.get("assets", []):
+                      assets = []
+                  ids = set()
+                  paths = set()
+                  for index, item in enumerate(assets):
                       if not isinstance(item, dict):
-                          errors.append("each asset entry must be an object")
+                          errors.append(f"assets[{index}] must be an object")
                           continue
-                      path = item.get("path")
-                      if not isinstance(path, str) or not path or pathlib.PurePosixPath(path).is_absolute() or ".." in pathlib.PurePosixPath(path).parts:
+                      missing = required_fields - item.keys()
+                      if missing:
+                          errors.append(f"assets[{index}] missing fields: {sorted(missing)}")
+                          continue
+                      asset_id = item["id"]
+                      path = item["path"]
+                      if not isinstance(asset_id, str) or not re.fullmatch(r"[a-z0-9][a-z0-9-]*", asset_id):
+                          errors.append(f"assets[{index}] has invalid id: {asset_id!r}")
+                      elif asset_id in ids:
+                          errors.append(f"duplicate asset id: {asset_id}")
+                      ids.add(asset_id)
+                      if not isinstance(path, str) or not path or pathlib.PurePosixPath(path).is_absolute() or ".." in pathlib.PurePosixPath(path).parts or "\\" in path:
                           errors.append(f"invalid asset path: {path!r}")
                           continue
-                      if not (root / path).is_file():
-                          errors.append(f"catalogued asset does not exist: {path}")
-                      if item.get("status") not in {"approved", "draft", "deprecated", "restricted"}:
-                          errors.append(f"invalid status for {path}: {item.get('status')!r}")
+                      if path in paths:
+                          errors.append(f"duplicate asset path: {path}")
+                      paths.add(path)
+                      asset_file = root / path
+                      if asset_file.is_symlink() or not asset_file.is_file():
+                          errors.append(f"catalogued asset is missing or a symlink: {path}")
+                      if item["status"] not in allowed_statuses:
+                          errors.append(f"invalid status for {path}: {item['status']!r}")
+                      for field in ("category", "description", "source", "license"):
+                          if not isinstance(item[field], str) or not item[field].strip():
+                              errors.append(f"assets[{index}] has empty or invalid {field}")
+                      if item["status"] == "approved" and not (item.get("reviewer") and item.get("approved_on")):
+                          errors.append(f"approved asset requires reviewer and approved_on: {path}")
               except (OSError, json.JSONDecodeError) as exc:
                   errors.append(f"cannot read metadata/assets.json: {exc}")
+
+          if not schema.is_file():
+              errors.append("metadata/assets.schema.json is required")
+          else:
+              try:
+                  schema_data = json.loads(schema.read_text(encoding="utf-8"))
+                  if schema_data.get("type") != "object" or "assets" not in schema_data.get("properties", {}):
+                      errors.append("metadata/assets.schema.json has an invalid top-level shape")
+              except (OSError, json.JSONDecodeError) as exc:
+                  errors.append(f"cannot read metadata/assets.schema.json: {exc}")
 
           for svg in root.rglob("*.svg"):
               if ".git" in svg.parts:
@@ -70,10 +109,14 @@ jobs:
                           val = value.strip().lower()
                           if attr.startswith("on"):
                               errors.append(f"event handler in SVG {svg}: {key}")
-                          if attr in {"href", "src"} and (val.startswith(("http:", "https:", "//", "javascript:", "data:"))):
+                          if attr in {"href", "src"} and val.startswith(("http:", "https:", "//", "javascript:", "data:")):
                               errors.append(f"external or active reference in SVG {svg}: {key}")
               except (ET.ParseError, OSError) as exc:
                   errors.append(f"invalid SVG {svg}: {exc}")
+
+          for asset in root.rglob("*"):
+              if asset.is_file() and not asset.is_symlink() and asset.stat().st_size > 5 * 1024 * 1024:
+                  errors.append(f"asset exceeds the 5 MiB repository limit: {asset}")
 
           if errors:
               print("\n".join(f"::error::{error}" for error in errors))
