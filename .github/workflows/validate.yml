@@ -1,0 +1,82 @@
+name: Brand repository validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: brandings-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate brand assets and metadata
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Validate repository content
+        shell: python
+        run: |
+          import json
+          import pathlib
+          import sys
+          import xml.etree.ElementTree as ET
+
+          root = pathlib.Path(".")
+          errors = []
+          metadata = root / "metadata" / "assets.json"
+
+          if metadata.exists():
+              try:
+                  data = json.loads(metadata.read_text(encoding="utf-8"))
+                  if not isinstance(data, dict) or data.get("schema_version") != 1:
+                      errors.append("metadata/assets.json must be an object with schema_version=1")
+                  if not isinstance(data.get("assets", []), list):
+                      errors.append("metadata/assets.json assets must be a list")
+                  for item in data.get("assets", []):
+                      if not isinstance(item, dict):
+                          errors.append("each asset entry must be an object")
+                          continue
+                      path = item.get("path")
+                      if not isinstance(path, str) or not path or pathlib.PurePosixPath(path).is_absolute() or ".." in pathlib.PurePosixPath(path).parts:
+                          errors.append(f"invalid asset path: {path!r}")
+                          continue
+                      if not (root / path).is_file():
+                          errors.append(f"catalogued asset does not exist: {path}")
+                      if item.get("status") not in {"approved", "draft", "deprecated", "restricted"}:
+                          errors.append(f"invalid status for {path}: {item.get('status')!r}")
+              except (OSError, json.JSONDecodeError) as exc:
+                  errors.append(f"cannot read metadata/assets.json: {exc}")
+
+          for svg in root.rglob("*.svg"):
+              if ".git" in svg.parts:
+                  continue
+              try:
+                  tree = ET.parse(svg)
+                  for element in tree.iter():
+                      tag = element.tag.rsplit("}", 1)[-1].lower()
+                      if tag in {"script", "foreignobject", "iframe", "object", "embed"}:
+                          errors.append(f"unsafe SVG element in {svg}: {tag}")
+                      for key, value in element.attrib.items():
+                          attr = key.rsplit("}", 1)[-1].lower()
+                          val = value.strip().lower()
+                          if attr.startswith("on"):
+                              errors.append(f"event handler in SVG {svg}: {key}")
+                          if attr in {"href", "src"} and (val.startswith(("http:", "https:", "//", "javascript:", "data:"))):
+                              errors.append(f"external or active reference in SVG {svg}: {key}")
+              except (ET.ParseError, OSError) as exc:
+                  errors.append(f"invalid SVG {svg}: {exc}")
+
+          if errors:
+              print("\n".join(f"::error::{error}" for error in errors))
+              sys.exit(1)
+
+          print("Brand repository validation passed.")
