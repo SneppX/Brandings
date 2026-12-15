@@ -104,6 +104,46 @@
         "jpeg": "1200x1200"
       },
       "background": "white"
+    },
+    {
+      "id": "sneppx-logo-sneppx-black-transparent",
+      "path": "assets/logos/svg/sneppx-black-transparent.svg",
+      "category": "organization-logo-symbol",
+      "description": "Draft black SneppX symbol with transparent SVG and PNG backgrounds; JPEG export is flattened on white because JPEG has no alpha channel.",
+      "status": "draft",
+      "source": "User-provided SneppX logo reference image (ChatGPT Library file 1000075793.webp); vector geometry follows existing square symbol masters.",
+      "license": "SneppX internal asset; rights and approval status pending.",
+      "exports": {
+        "png": "assets/logos/raster/sneppx-black-transparent.png",
+        "jpeg": "assets/logos/raster/sneppx-black-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "transparent",
+      "color": "black"
+    },
+    {
+      "id": "sneppx-logo-sneppx-white-transparent",
+      "path": "assets/logos/svg/sneppx-white-transparent.svg",
+      "category": "organization-logo-symbol",
+      "description": "Draft white SneppX symbol with transparent SVG and PNG backgrounds; JPEG export is flattened on black because JPEG has no alpha channel.",
+      "status": "draft",
+      "source": "User-provided SneppX logo reference image (ChatGPT Library file 1000075793.webp); vector geometry follows existing square symbol masters.",
+      "license": "SneppX internal asset; rights and approval status pending.",
+      "exports": {
+        "png": "assets/logos/raster/sneppx-white-transparent.png",
+        "jpeg": "assets/logos/raster/sneppx-white-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "transparent",
+      "color": "white"
     }
   ]
 }
