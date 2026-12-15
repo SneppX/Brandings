@@ -47,6 +47,63 @@
       "source": "https://github.com/SneppX/vstodo/blob/main/docs/favicon.svg",
       "license": "SneppX internal asset; see LICENSE; approval pending.",
       "dimensions": "64x64"
+    },
+    {
+      "id": "sneppx-logo-black-on-white",
+      "path": "assets/logos/svg/sneppx-black-on-white.svg",
+      "category": "organization-logo",
+      "description": "Draft square SneppX symbol for light backgrounds: dark geometric mark with blue center accent on white. Vector tracing of the user-provided SneppX identity reference; geometry should be reviewed before approval.",
+      "status": "draft",
+      "source": "User-provided SneppX logo reference image (ChatGPT Library file 1000075793.webp); no external source URL.",
+      "license": "SneppX internal asset; rights and approval status pending.",
+      "exports": {
+        "png": "assets/logos/raster/sneppx-black-on-white.png",
+        "jpeg": "assets/logos/raster/sneppx-black-on-white.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "white"
+    },
+    {
+      "id": "sneppx-logo-white-on-black",
+      "path": "assets/logos/svg/sneppx-white-on-black.svg",
+      "category": "organization-logo",
+      "description": "Draft square monochrome SneppX symbol for dark backgrounds: white geometric mark on black, preserving the central negative-space seam. Intended as the organization avatar candidate.",
+      "status": "draft",
+      "source": "User-provided SneppX logo reference image (ChatGPT Library file 1000075793.webp); no external source URL.",
+      "license": "SneppX internal asset; rights and approval status pending.",
+      "exports": {
+        "png": "assets/logos/raster/sneppx-white-on-black.png",
+        "jpeg": "assets/logos/raster/sneppx-white-on-black.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "black"
+    },
+    {
+      "id": "sneppx-logo-vertical-lockup",
+      "path": "assets/logos/svg/sneppx-vertical.svg",
+      "category": "organization-logo-lockup",
+      "description": "Draft vertical SneppX lockup with symbol above the SneppX wordmark, dark artwork and blue center accent on white.",
+      "status": "draft",
+      "source": "User-provided SneppX logo reference image (ChatGPT Library file 1000075793.webp); no external source URL.",
+      "license": "SneppX internal asset; rights and approval status pending.",
+      "exports": {
+        "png": "assets/logos/raster/sneppx-vertical.png",
+        "jpeg": "assets/logos/raster/sneppx-vertical.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "800x800",
+        "png": "1200x1200",
+        "jpeg": "1200x1200"
+      },
+      "background": "white"
     }
   ]
 }
