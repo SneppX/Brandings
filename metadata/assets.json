@@ -144,6 +144,310 @@
       },
       "background": "transparent",
       "color": "white"
+    },
+    {
+      "id": "vstodo-logo-symbol-black-transparent",
+      "path": "assets/logos/vstodo/svg/vstodo-symbol-black-transparent.svg",
+      "category": "product-logo",
+      "description": "VSTodo symbol black transparent. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-symbol-black-transparent.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-symbol-black-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "vstodo-logo-symbol-white-transparent",
+      "path": "assets/logos/vstodo/svg/vstodo-symbol-white-transparent.svg",
+      "category": "product-logo",
+      "description": "VSTodo symbol white transparent. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-symbol-white-transparent.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-symbol-white-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "vstodo-logo-horizontal-black-transparent",
+      "path": "assets/logos/vstodo/svg/vstodo-horizontal-black-transparent.svg",
+      "category": "product-logo",
+      "description": "VSTodo horizontal black transparent. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-horizontal-black-transparent.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-horizontal-black-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "vstodo-logo-horizontal-white-transparent",
+      "path": "assets/logos/vstodo/svg/vstodo-horizontal-white-transparent.svg",
+      "category": "product-logo",
+      "description": "VSTodo horizontal white transparent. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-horizontal-white-transparent.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-horizontal-white-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "vstodo-logo-horizontal-black-on-white",
+      "path": "assets/logos/vstodo/svg/vstodo-horizontal-black-on-white.svg",
+      "category": "product-logo",
+      "description": "VSTodo horizontal black on white. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-horizontal-black-on-white.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-horizontal-black-on-white.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "white"
+    },
+    {
+      "id": "vstodo-logo-horizontal-white-on-black",
+      "path": "assets/logos/vstodo/svg/vstodo-horizontal-white-on-black.svg",
+      "category": "product-logo",
+      "description": "VSTodo horizontal white on black. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-horizontal-white-on-black.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-horizontal-white-on-black.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "black"
+    },
+    {
+      "id": "vstodo-logo-vertical-black-on-white",
+      "path": "assets/logos/vstodo/svg/vstodo-vertical-black-on-white.svg",
+      "category": "product-logo",
+      "description": "VSTodo vertical black on white. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-vertical-black-on-white.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-vertical-black-on-white.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "800x800",
+        "png": "1200x1200",
+        "jpeg": "1200x1200"
+      },
+      "background": "white"
+    },
+    {
+      "id": "vstodo-logo-vertical-white-on-black",
+      "path": "assets/logos/vstodo/svg/vstodo-vertical-white-on-black.svg",
+      "category": "product-logo",
+      "description": "VSTodo vertical white on black. A commit-graph V: two revision paths converge into a precise merge node, expressing branching, history, and integration without borrowing Git branding.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/VSTodo; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/vstodo/raster/vstodo-vertical-white-on-black.png",
+        "jpeg": "assets/logos/vstodo/raster/vstodo-vertical-white-on-black.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "800x800",
+        "png": "1200x1200",
+        "jpeg": "1200x1200"
+      },
+      "background": "black"
+    },
+    {
+      "id": "sfaa-logo-symbol-black-transparent",
+      "path": "assets/logos/sfaa/svg/sfaa-symbol-black-transparent.svg",
+      "category": "product-logo",
+      "description": "SFAA symbol black transparent. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-symbol-black-transparent.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-symbol-black-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "sfaa-logo-symbol-white-transparent",
+      "path": "assets/logos/sfaa/svg/sfaa-symbol-white-transparent.svg",
+      "category": "product-logo",
+      "description": "SFAA symbol white transparent. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-symbol-white-transparent.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-symbol-white-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "512x512",
+        "png": "1024x1024",
+        "jpeg": "1024x1024"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "sfaa-logo-horizontal-black-transparent",
+      "path": "assets/logos/sfaa/svg/sfaa-horizontal-black-transparent.svg",
+      "category": "product-logo",
+      "description": "SFAA horizontal black transparent. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-horizontal-black-transparent.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-horizontal-black-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "sfaa-logo-horizontal-white-transparent",
+      "path": "assets/logos/sfaa/svg/sfaa-horizontal-white-transparent.svg",
+      "category": "product-logo",
+      "description": "SFAA horizontal white transparent. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-horizontal-white-transparent.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-horizontal-white-transparent.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "transparent"
+    },
+    {
+      "id": "sfaa-logo-horizontal-black-on-white",
+      "path": "assets/logos/sfaa/svg/sfaa-horizontal-black-on-white.svg",
+      "category": "product-logo",
+      "description": "SFAA horizontal black on white. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-horizontal-black-on-white.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-horizontal-black-on-white.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "white"
+    },
+    {
+      "id": "sfaa-logo-horizontal-white-on-black",
+      "path": "assets/logos/sfaa/svg/sfaa-horizontal-white-on-black.svg",
+      "category": "product-logo",
+      "description": "SFAA horizontal white on black. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-horizontal-white-on-black.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-horizontal-white-on-black.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "1200x320",
+        "png": "1800x480",
+        "jpeg": "1800x480"
+      },
+      "background": "black"
+    },
+    {
+      "id": "sfaa-logo-vertical-black-on-white",
+      "path": "assets/logos/sfaa/svg/sfaa-vertical-black-on-white.svg",
+      "category": "product-logo",
+      "description": "SFAA vertical black on white. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-vertical-black-on-white.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-vertical-black-on-white.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "800x800",
+        "png": "1200x1200",
+        "jpeg": "1200x1200"
+      },
+      "background": "white"
+    },
+    {
+      "id": "sfaa-logo-vertical-white-on-black",
+      "path": "assets/logos/sfaa/svg/sfaa-vertical-white-on-black.svg",
+      "category": "product-logo",
+      "description": "SFAA vertical white on black. A modular capability network: reusable skill units connect through a shared core, representing structured knowledge, specialist profiles, and composable engineering capabilities.",
+      "status": "draft",
+      "source": "Original project identity concept authored for SneppX/SFAA; no third-party source.",
+      "license": "SneppX internal asset; approval pending.",
+      "exports": {
+        "png": "assets/logos/sfaa/raster/sfaa-vertical-white-on-black.png",
+        "jpeg": "assets/logos/sfaa/raster/sfaa-vertical-white-on-black.jpg"
+      },
+      "dimensions": {
+        "svg_viewBox": "800x800",
+        "png": "1200x1200",
+        "jpeg": "1200x1200"
+      },
+      "background": "black"
     }
   ]
 }

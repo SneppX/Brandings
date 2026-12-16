@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="VSTodo logo"><title>VSTodo logo</title><g transform="translate(20 0) scale(.68)"><g fill="none" stroke="#17212B" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M112 112 L256 392 L400 112"/>
+ <path d="M112 112 L112 206 L256 392"/>
+ <path d="M400 112 L400 206 L256 392"/>
+ </g>
+ <g fill="#17212B"><circle cx="112" cy="112" r="34"/><circle cx="400" cy="112" r="34"/></g>
+ <circle cx="256" cy="392" r="46" fill="#2676D2"/>
+ <circle cx="256" cy="392" r="16" fill="#FFFFFF"/></g><text x="560" y="205" fill="#17212B" font-family="Inter, DejaVu Sans, sans-serif" font-size="126" font-weight="750" letter-spacing="-5">VSTodo</text><text x="566" y="260" fill="#17212B" opacity=".72" font-family="Inter, DejaVu Sans, sans-serif" font-size="24" font-weight="600" letter-spacing="3">VERSION CONTROL, BUILT INDEPENDENTLY</text></svg>

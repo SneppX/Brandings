@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="SFAA logo"><title>SFAA logo</title><g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M256 256 L256 94 M256 256 L397 174 M256 256 L397 338 M256 256 L256 418 M256 256 L115 338 M256 256 L115 174"/>
+ </g>
+ <g fill="#FFFFFF">
+ <rect x="218" y="56" width="76" height="76" rx="18"/>
+ <rect x="362" y="132" width="76" height="76" rx="18"/>
+ <rect x="362" y="300" width="76" height="76" rx="18"/>
+ <rect x="218" y="380" width="76" height="76" rx="18"/>
+ <rect x="74" y="300" width="76" height="76" rx="18"/>
+ <rect x="74" y="132" width="76" height="76" rx="18"/>
+ </g>
+ <circle cx="256" cy="256" r="62" fill="#6B5CE7"/>
+ <circle cx="256" cy="256" r="22" fill="#FFFFFF"/></svg>

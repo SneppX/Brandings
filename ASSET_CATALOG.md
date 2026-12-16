@@ -44,3 +44,12 @@ Five existing product/site assets have been copied into this repository as draft
 ## Draft logo variants
 
 See [assets/logos/README.md](assets/logos/README.md) for the five traced logo variants, export paths, dimensions, intended backgrounds, and provenance. All remain draft pending maintainer review.
+
+
+## VSTodo and SFAA project logo families
+
+Original draft logo families have been added for [VSTodo](assets/logos/vstodo/) and
+[SFAA](assets/logos/sfaa/). Each family contains eight SVG masters and matching PNG
+and JPEG exports: transparent horizontal wordmarks for GitHub theme switching,
+solid-background horizontal lockups, vertical lockups, and transparent symbol marks.
+See [PROJECT_LOGOS.md](assets/logos/PROJECT_LOGOS.md) for rationale and usage.
