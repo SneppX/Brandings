@@ -72,7 +72,7 @@
             }
           },
           "dimensions": {
-            "type": "string"
+            "type": ["string", "object"]
           },
           "reviewer": {
             "type": "string"
